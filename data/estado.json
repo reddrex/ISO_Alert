@@ -1,13 +1,13 @@
 {
   "version_esquema": 1,
-  "generado": "2026-11-18T14:05:42+00:00",
+  "generado": "2026-11-25T15:40:24+00:00",
   "fuentes": {
     "iso": {
       "url": "https://isopublicstorageprod.blob.core.windows.net/opendata/_latest/iso_deliverables_metadata/json/iso_deliverables_metadata.jsonl",
-      "last_modified": "2026-11-18T00:41:44+00:00",
-      "etag": "0x8DF450CB8894842",
-      "sha256": "8e84f92f07435b62ed4c803be22ac08b28ba1cb4ee51e72d8db60b2de774c8d5",
-      "registros": 81856
+      "last_modified": "2026-11-25T00:42:12+00:00",
+      "etag": "0x8DF4A8CF2085CBE",
+      "sha256": "9170f57cbb9d3d354b60493a2c3ed729e46717516a48bd3153745f7bf2d54255",
+      "registros": 81910
     }
   },
   "entregables": {
@@ -11543,7 +11543,7 @@
       "parte": null,
       "tipo": "IS",
       "suplemento": false,
-      "etapa": 9520,
+      "etapa": 9560,
       "edicion": 1,
       "publicacion": "2008-12-15",
       "titulo_en": "Information technology — Biometrics — BioAPI Interworking Protocol",
@@ -29880,7 +29880,7 @@
       "etapa": 5000,
       "edicion": 2,
       "publicacion": null,
-      "titulo_en": "Software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality models for AI systems",
+      "titulo_en": "Software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality models for artifical intelligence (AI) systems",
       "replaces": [
         80655
       ],
@@ -29977,7 +29977,7 @@
       "parte": "3",
       "tipo": "IS",
       "suplemento": false,
-      "etapa": 9092,
+      "etapa": 9599,
       "edicion": 4,
       "publicacion": "2025-07-14",
       "titulo_en": "Information technology — Common Biometric Exchange Formats Framework — Part 3: Patron format specifications",
@@ -30144,6 +30144,42 @@
       "replaces": [
         36577,
         19044
+      ],
+      "replaced_by": [],
+      "normas": [
+        "ISO 11064"
+      ]
+    },
+    "88475": {
+      "referencia": "ISO/PWI 11064-4",
+      "numero": "11064",
+      "parte": "4",
+      "tipo": "IS",
+      "suplemento": false,
+      "etapa": 98,
+      "edicion": 3,
+      "publicacion": null,
+      "titulo_en": "Ergonomic design of control centres — Part 4: Layout and dimensions of workstations",
+      "replaces": [
+        54419
+      ],
+      "replaced_by": [],
+      "normas": [
+        "ISO 11064"
+      ]
+    },
+    "88476": {
+      "referencia": "ISO/PWI 11064-5",
+      "numero": "11064",
+      "parte": "5",
+      "tipo": "IS",
+      "suplemento": false,
+      "etapa": 98,
+      "edicion": 2,
+      "publicacion": null,
+      "titulo_en": "Ergonomic design of control centres — Part 5: Displays and controls",
+      "replaces": [
+        44691
       ],
       "replaced_by": [],
       "normas": [
@@ -32154,14 +32190,14 @@
       ]
     },
     "93888": {
-      "referencia": "ISO/IEC 19785-3",
+      "referencia": "ISO/IEC 19785-3:2026",
       "numero": "19785",
       "parte": "3",
       "tipo": "IS",
       "suplemento": false,
-      "etapa": 6000,
+      "etapa": 6060,
       "edicion": 5,
-      "publicacion": null,
+      "publicacion": "2026-11-20",
       "titulo_en": "Information technology — Common Biometric Exchange Formats Framework (CBEFF) — Part 3: Patron format specifications",
       "replaces": [
         88377
@@ -32278,12 +32314,12 @@
       ]
     },
     "94287": {
-      "referencia": "ISO/CD 9241-391",
+      "referencia": "ISO/DIS 9241-391",
       "numero": "9241",
       "parte": "391",
       "tipo": "IS",
       "suplemento": false,
-      "etapa": 3099,
+      "etapa": 4000,
       "edicion": 2,
       "publicacion": null,
       "titulo_en": "Ergonomics of human-system interaction — Part 391: Requirements, analysis and compliance test methods for the reduction of photosensitive seizures",
@@ -32301,7 +32337,7 @@
       "parte": "6",
       "tipo": "IS",
       "suplemento": true,
-      "etapa": 4000,
+      "etapa": 4020,
       "edicion": 9,
       "publicacion": null,
       "titulo_en": "Information technology — Open systems interconnection — Part 6: The Directory: Selected attribute types — Amendment 2",
@@ -32544,7 +32580,7 @@
       "etapa": 2000,
       "edicion": 2,
       "publicacion": null,
-      "titulo_en": "Software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality models for AI systems — Amendment 1",
+      "titulo_en": "Software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality models for artifical intelligence (AI) systems — Amendment 1",
       "replaces": [],
       "replaced_by": [],
       "normas": [
@@ -36342,18 +36378,16 @@
       "alcance": "serie",
       "categoria": "biometria",
       "familia": "formatos-biometricos",
-      "estado": "en_revision",
+      "estado": "vigente",
       "subestado": null,
       "titulo_en": "Information technology — Common Biometric Exchange Formats Framework",
       "vigentes": [
         77892,
         75534,
-        88377,
+        93888,
         89072
       ],
-      "en_desarrollo": [
-        93888
-      ],
+      "en_desarrollo": [],
       "sustituida_por": [],
       "suplementos": [],
       "partes": [
@@ -36393,13 +36427,11 @@
         {
           "parte": "3",
           "citada": true,
-          "estado": "en_revision",
+          "estado": "vigente",
           "subestado": null,
-          "vigente": 88377,
-          "ultima": 88377,
-          "proyectos": [
-            93888
-          ],
+          "vigente": 93888,
+          "ultima": 93888,
+          "proyectos": [],
           "suplementos": [],
           "sustituida_por": []
         },
@@ -36417,8 +36449,7 @@
       ],
       "recuento": {
         "no_publicada": 1,
-        "vigente": 3,
-        "en_revision": 1
+        "vigente": 4
       },
       "edicion_citada": null,
       "codigo_actual": null,

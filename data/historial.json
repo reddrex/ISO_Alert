@@ -1,5 +1,97 @@
 [
   {
+    "id": "ece6e9a4701df75e",
+    "tipo": "proyecto_avanza",
+    "normas": [
+      "ISO 9241"
+    ],
+    "resumen": "El proyecto ISO/DIS 9241-391 está en consulta pública (40.00).",
+    "notificable": false,
+    "detectado": "2026-11-25",
+    "dato_fecha": "2026-11-25",
+    "fuente": "iso",
+    "entregable": {
+      "id": 94287,
+      "referencia": "ISO/DIS 9241-391"
+    },
+    "sustituye": [
+      {
+        "id": 56350,
+        "referencia": "ISO 9241-391:2016",
+        "suplemento": false
+      }
+    ],
+    "etapa_anterior": 3099,
+    "etapa_nueva": 4000,
+    "issue": null
+  },
+  {
+    "id": "d7d43491a1185359",
+    "tipo": "proyecto_avanza",
+    "normas": [
+      "ISO/IEC 9594"
+    ],
+    "resumen": "El proyecto ISO/IEC 9594-6:2020/DAmd 2 está en consulta pública (40.20).",
+    "notificable": false,
+    "detectado": "2026-11-25",
+    "dato_fecha": "2026-11-25",
+    "fuente": "iso",
+    "entregable": {
+      "id": 94435,
+      "referencia": "ISO/IEC 9594-6:2020/DAmd 2"
+    },
+    "sustituye": [],
+    "etapa_anterior": 4000,
+    "etapa_nueva": 4020,
+    "issue": null
+  },
+  {
+    "id": "9d59d45d3d02a568",
+    "tipo": "edicion_nueva",
+    "normas": [
+      "ISO/IEC 19785"
+    ],
+    "resumen": "ISO publica ISO/IEC 19785-3:2026, que sustituye a ISO/IEC 19785-3:2025.",
+    "notificable": true,
+    "detectado": "2026-11-25",
+    "dato_fecha": "2026-11-25",
+    "fuente": "iso",
+    "entregable": {
+      "id": 93888,
+      "referencia": "ISO/IEC 19785-3:2026"
+    },
+    "sustituye": [
+      {
+        "id": 88377,
+        "referencia": "ISO/IEC 19785-3:2025",
+        "suplemento": false
+      }
+    ],
+    "etapa_anterior": 6000,
+    "etapa_nueva": 6060,
+    "issue": 5
+  },
+  {
+    "id": "5a332b1cc7991ebf",
+    "tipo": "anulacion_propuesta",
+    "normas": [
+      "ISO/IEC 24708"
+    ],
+    "resumen": "Se ha propuesto anular ISO/IEC 24708:2008 (95.60).",
+    "notificable": false,
+    "detectado": "2026-11-25",
+    "dato_fecha": "2026-11-25",
+    "fuente": "iso",
+    "entregable": {
+      "id": 43611,
+      "referencia": "ISO/IEC 24708:2008"
+    },
+    "sustituye": [],
+    "etapa_anterior": 9520,
+    "etapa_nueva": 9560,
+    "issue": null
+  },
+  {
     "id": "ee61142c22f08204",
     "tipo": "parte_nueva",
     "normas": [

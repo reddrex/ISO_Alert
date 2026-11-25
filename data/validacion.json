@@ -1,16 +1,16 @@
 {
-  "generado": "2026-11-18T14:05:49+00:00",
+  "generado": "2026-11-25T15:40:31+00:00",
   "fuente": {
     "url": "https://isopublicstorageprod.blob.core.windows.net/opendata/_latest/iso_deliverables_metadata/json/iso_deliverables_metadata.jsonl",
-    "last_modified": "2026-11-18T00:41:44+00:00",
-    "sha256": "8e84f92f07435b62ed4c803be22ac08b28ba1cb4ee51e72d8db60b2de774c8d5",
-    "registros": 81856
+    "last_modified": "2026-11-25T00:42:12+00:00",
+    "sha256": "9170f57cbb9d3d354b60493a2c3ed729e46717516a48bd3153745f7bf2d54255",
+    "registros": 81910
   },
   "resumen": {
     "total": 114,
     "por_estado": {
-      "en_revision": 31,
-      "vigente": 76,
+      "en_revision": 30,
+      "vigente": 77,
       "sustituida": 6,
       "no_publicada": 1
     },
@@ -3407,8 +3407,8 @@
       "categoria": "biometria",
       "familia": "formatos-biometricos",
       "encontrada": true,
-      "estado": "en_revision",
-      "estado_txt": "En revisión",
+      "estado": "vigente",
+      "estado_txt": "Vigente",
       "subestado": null,
       "subestado_txt": null,
       "vigentes": [
@@ -3429,12 +3429,12 @@
           "url": "https://www.iso.org/standard/75534.html"
         },
         {
-          "iso_id": 88377,
-          "referencia": "ISO/IEC 19785-3:2025",
-          "anio": "2025",
-          "etapa": "90.92",
-          "titulo_en": "Information technology — Common Biometric Exchange Formats Framework — Part 3: Patron format specifications",
-          "url": "https://www.iso.org/standard/88377.html"
+          "iso_id": 93888,
+          "referencia": "ISO/IEC 19785-3:2026",
+          "anio": "2026",
+          "etapa": "60.60",
+          "titulo_en": "Information technology — Common Biometric Exchange Formats Framework (CBEFF) — Part 3: Patron format specifications",
+          "url": "https://www.iso.org/standard/93888.html"
         },
         {
           "iso_id": 89072,
@@ -3445,16 +3445,7 @@
           "url": "https://www.iso.org/standard/89072.html"
         }
       ],
-      "en_desarrollo": [
-        {
-          "iso_id": 93888,
-          "referencia": "ISO/IEC 19785-3",
-          "anio": null,
-          "etapa": "60.00",
-          "titulo_en": "Information technology — Common Biometric Exchange Formats Framework (CBEFF) — Part 3: Patron format specifications",
-          "url": "https://www.iso.org/standard/93888.html"
-        }
-      ],
+      "en_desarrollo": [],
       "sustituida_por": [],
       "suplementos": [],
       "partes": {
@@ -3463,8 +3454,7 @@
         "citadas": [],
         "recuento": {
           "no_publicada": 1,
-          "vigente": 3,
-          "en_revision": 1
+          "vigente": 4
         },
         "detalle_citadas": []
       },
@@ -4082,7 +4072,7 @@
           "iso_id": 43611,
           "referencia": "ISO/IEC 24708:2008",
           "anio": "2008",
-          "etapa": "95.20",
+          "etapa": "95.60",
           "titulo_en": "Information technology — Biometrics — BioAPI Interworking Protocol",
           "url": "https://www.iso.org/standard/43611.html"
         }
@@ -7297,7 +7287,7 @@
           "referencia": "ISO/IEC FDIS 25059",
           "anio": null,
           "etapa": "50.00",
-          "titulo_en": "Software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality models for AI systems",
+          "titulo_en": "Software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality models for artifical intelligence (AI) systems",
           "url": "https://www.iso.org/standard/88234.html"
         }
       ],
