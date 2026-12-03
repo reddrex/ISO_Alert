@@ -1,10 +1,10 @@
 {
   "version_esquema": 1,
-  "generado": "2026-11-25T15:40:27+00:00",
+  "generado": "2026-12-03T05:06:46+00:00",
   "cobertura": {
     "desde": "2000-01-01",
     "primera_tabla": "2000-01-18",
-    "ultimo_dia": "2026-11-24",
+    "ultimo_dia": "2026-12-02",
     "dias_fallidos": [
       "2000-08-05"
     ]

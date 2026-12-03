@@ -1,5 +1,65 @@
 [
   {
+    "id": "ee6b4e3064573941",
+    "tipo": "proyecto_avanza",
+    "normas": [
+      "ISO 9241"
+    ],
+    "resumen": "El proyecto ISO/DTR 9241-520.3 está en fase de aprobación (50.20).",
+    "notificable": false,
+    "detectado": "2026-12-03",
+    "dato_fecha": "2026-12-02",
+    "fuente": "iso",
+    "entregable": {
+      "id": 88331,
+      "referencia": "ISO/DTR 9241-520.3"
+    },
+    "sustituye": [],
+    "etapa_anterior": 5000,
+    "etapa_nueva": 5020,
+    "issue": null
+  },
+  {
+    "id": "b82f6bfd82a171d3",
+    "tipo": "anulacion",
+    "normas": [
+      "ISO/IEC 24708"
+    ],
+    "resumen": "ISO anula ISO/IEC 24708:2008 sin sustituirla por otra edición.",
+    "notificable": true,
+    "detectado": "2026-12-03",
+    "dato_fecha": "2026-12-02",
+    "fuente": "iso",
+    "entregable": {
+      "id": 43611,
+      "referencia": "ISO/IEC 24708:2008"
+    },
+    "sustituye": [],
+    "etapa_anterior": 9560,
+    "etapa_nueva": 9599,
+    "issue": 6
+  },
+  {
+    "id": "896c2a0078d7125a",
+    "tipo": "proyecto_avanza",
+    "normas": [
+      "ISO/IEC 29110"
+    ],
+    "resumen": "El proyecto ISO/IEC 29110-2-1:2015/DAmd 2 está en consulta pública (40.60).",
+    "notificable": false,
+    "detectado": "2026-12-03",
+    "dato_fecha": "2026-12-02",
+    "fuente": "iso",
+    "entregable": {
+      "id": 94717,
+      "referencia": "ISO/IEC 29110-2-1:2015/DAmd 2"
+    },
+    "sustituye": [],
+    "etapa_anterior": 4020,
+    "etapa_nueva": 4060,
+    "issue": null
+  },
+  {
     "id": "ece6e9a4701df75e",
     "tipo": "proyecto_avanza",
     "normas": [

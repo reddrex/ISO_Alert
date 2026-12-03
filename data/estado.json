@@ -1,13 +1,13 @@
 {
   "version_esquema": 1,
-  "generado": "2026-11-25T15:40:24+00:00",
+  "generado": "2026-12-03T05:06:45+00:00",
   "fuentes": {
     "iso": {
       "url": "https://isopublicstorageprod.blob.core.windows.net/opendata/_latest/iso_deliverables_metadata/json/iso_deliverables_metadata.jsonl",
-      "last_modified": "2026-11-25T00:42:12+00:00",
-      "etag": "0x8DF4A8CF2085CBE",
-      "sha256": "9170f57cbb9d3d354b60493a2c3ed729e46717516a48bd3153745f7bf2d54255",
-      "registros": 81910
+      "last_modified": "2026-12-02T00:41:33+00:00",
+      "etag": "0x8DF500D0396D583",
+      "sha256": "1aa347041aec24e5e0ac8012fbdf31f8ccc7d2db1142b5159c384a1d14e8d16a",
+      "registros": 81945
     }
   },
   "entregables": {
@@ -11543,7 +11543,7 @@
       "parte": null,
       "tipo": "IS",
       "suplemento": false,
-      "etapa": 9560,
+      "etapa": 9599,
       "edicion": 1,
       "publicacion": "2008-12-15",
       "titulo_en": "Information technology — Biometrics — BioAPI Interworking Protocol",
@@ -29929,7 +29929,7 @@
       "parte": "520",
       "tipo": "TR",
       "suplemento": false,
-      "etapa": 5000,
+      "etapa": 5020,
       "edicion": 1,
       "publicacion": null,
       "titulo_en": "Ergonomics of human-system interaction — Part 520: Ergonomics aspect of activity-based working (ABW)",
@@ -32407,7 +32407,7 @@
       "parte": "2-1",
       "tipo": "IS",
       "suplemento": true,
-      "etapa": 4020,
+      "etapa": 4060,
       "edicion": 1,
       "publicacion": null,
       "titulo_en": "Software engineering — Lifecycle profiles for Very Small Entities (VSEs) — Part 2-1: Framework and taxonomy — Amendment 2: Removal of definitions not used in the document",
@@ -37069,18 +37069,16 @@
       "alcance": "norma",
       "categoria": "biometria",
       "familia": "bioapi",
-      "estado": "vigente",
-      "subestado": "anulacion_propuesta",
+      "estado": "anulada",
+      "subestado": null,
       "titulo_en": "Information technology — Biometrics — BioAPI Interworking Protocol",
-      "vigentes": [
-        43611
-      ],
+      "vigentes": [],
       "en_desarrollo": [],
       "sustituida_por": [],
       "suplementos": [],
       "partes": null,
       "recuento": {
-        "vigente": 1
+        "anulada": 1
       },
       "edicion_citada": null,
       "codigo_actual": null,
