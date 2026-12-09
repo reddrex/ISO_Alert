@@ -1,14 +1,14 @@
 {
-  "ejecucion": "2026-12-03T05:06:38+00:00",
-  "run_url": "https://github.com/reddrex/ISO_Alert/actions/runs/47040126799",
+  "ejecucion": "2026-12-09T19:00:14+00:00",
+  "run_url": "https://github.com/reddrex/ISO_Alert/actions/runs/48380556770",
   "resultado": "ok",
   "iso": {
-    "last_modified": "2026-12-02T00:41:33+00:00",
-    "sha256": "1aa347041aec24e5e0ac8012fbdf31f8ccc7d2db1142b5159c384a1d14e8d16a"
+    "last_modified": "2026-12-09T00:41:56+00:00",
+    "sha256": "fffe9668a8e7722521fd1b0cbfc5672eff173d5dcd92987e4afb8551fb834690"
   },
   "boe": {
-    "ultimo_dia": "2026-12-02"
+    "ultimo_dia": "2026-12-08"
   },
-  "eventos_nuevos": 3,
-  "avisos": 1
+  "eventos_nuevos": 10,
+  "avisos": 0
 }

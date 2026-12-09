@@ -1,5 +1,262 @@
 [
   {
+    "id": "fba20a5b21d2f125",
+    "tipo": "proyecto_avanza",
+    "normas": [
+      "ISO/IEC/IEEE 29148"
+    ],
+    "resumen": "El proyecto ISO/IEC/IEEE DIS 29148 está en consulta pública (40.60).",
+    "notificable": false,
+    "detectado": "2026-12-09",
+    "dato_fecha": "2026-12-09",
+    "fuente": "iso",
+    "entregable": {
+      "id": 94091,
+      "referencia": "ISO/IEC/IEEE DIS 29148"
+    },
+    "sustituye": [
+      {
+        "id": 72089,
+        "referencia": "ISO/IEC/IEEE 29148:2018",
+        "suplemento": false
+      }
+    ],
+    "etapa_anterior": 4020,
+    "etapa_nueva": 4060,
+    "issue": null
+  },
+  {
+    "id": "f617d4ef50b0cfb9",
+    "tipo": "revision_periodica",
+    "normas": [
+      "ISO 23081"
+    ],
+    "resumen": "ISO 23081-2:2021 entra en revisión periódica (90.60).",
+    "notificable": false,
+    "detectado": "2026-12-09",
+    "dato_fecha": "2026-12-09",
+    "fuente": "iso",
+    "entregable": {
+      "id": 81600,
+      "referencia": "ISO 23081-2:2021"
+    },
+    "sustituye": [
+      {
+        "id": 50863,
+        "referencia": "ISO 23081-2:2009",
+        "suplemento": false
+      }
+    ],
+    "etapa_anterior": 9020,
+    "etapa_nueva": 9060,
+    "issue": null
+  },
+  {
+    "id": "cd24b88f663c05ec",
+    "tipo": "confirmada",
+    "normas": [
+      "ISO/IEC 13249"
+    ],
+    "resumen": "ISO confirma ISO/IEC 13249-1:2016 sin cambios tras su revisión periódica.",
+    "notificable": false,
+    "detectado": "2026-12-09",
+    "dato_fecha": "2026-12-09",
+    "fuente": "iso",
+    "entregable": {
+      "id": 65144,
+      "referencia": "ISO/IEC 13249-1:2016"
+    },
+    "sustituye": [
+      {
+        "id": 38649,
+        "referencia": "ISO/IEC 13249-1:2007",
+        "suplemento": false
+      }
+    ],
+    "etapa_anterior": 9020,
+    "etapa_nueva": 9093,
+    "issue": null
+  },
+  {
+    "id": "65cd7ca13e907dbf",
+    "tipo": "proyecto_avanza",
+    "normas": [
+      "ISO 19005"
+    ],
+    "resumen": "El proyecto ISO/DIS 19005-4.2 está en consulta pública (40.99).",
+    "notificable": false,
+    "detectado": "2026-12-09",
+    "dato_fecha": "2026-12-09",
+    "fuente": "iso",
+    "entregable": {
+      "id": 86943,
+      "referencia": "ISO/DIS 19005-4.2"
+    },
+    "sustituye": [
+      {
+        "id": 71832,
+        "referencia": "ISO 19005-4:2020",
+        "suplemento": false
+      }
+    ],
+    "etapa_anterior": 4060,
+    "etapa_nueva": 4099,
+    "issue": null
+  },
+  {
+    "id": "5456debb04a93169",
+    "tipo": "confirmada",
+    "normas": [
+      "ISO/IEC 29110"
+    ],
+    "resumen": "ISO confirma ISO/IEC 29110-2-1:2015 sin cambios tras su revisión periódica.",
+    "notificable": false,
+    "detectado": "2026-12-09",
+    "dato_fecha": "2026-12-09",
+    "fuente": "iso",
+    "entregable": {
+      "id": 62712,
+      "referencia": "ISO/IEC 29110-2-1:2015"
+    },
+    "sustituye": [
+      {
+        "id": 51151,
+        "referencia": "ISO/IEC 29110-2:2011",
+        "suplemento": false
+      }
+    ],
+    "etapa_anterior": 9060,
+    "etapa_nueva": 9093,
+    "issue": null
+  },
+  {
+    "id": "38ca48630a021535",
+    "tipo": "revision_periodica",
+    "normas": [
+      "ISO 9241"
+    ],
+    "resumen": "ISO/TS 9241-620:2023 entra en revisión periódica (90.60).",
+    "notificable": false,
+    "detectado": "2026-12-09",
+    "dato_fecha": "2026-12-09",
+    "fuente": "iso",
+    "entregable": {
+      "id": 84930,
+      "referencia": "ISO/TS 9241-620:2023"
+    },
+    "sustituye": [],
+    "etapa_anterior": 9020,
+    "etapa_nueva": 9060,
+    "issue": null
+  },
+  {
+    "id": "3013376931270f40",
+    "tipo": "revision_periodica",
+    "normas": [
+      "ISO 9241"
+    ],
+    "resumen": "ISO 9241-400:2007 entra en revisión periódica (90.60).",
+    "notificable": false,
+    "detectado": "2026-12-09",
+    "dato_fecha": "2026-12-09",
+    "fuente": "iso",
+    "entregable": {
+      "id": 38896,
+      "referencia": "ISO 9241-400:2007"
+    },
+    "sustituye": [
+      {
+        "id": 30030,
+        "referencia": "ISO 9241-9:2000",
+        "suplemento": false
+      },
+      {
+        "id": 34603,
+        "referencia": "ISO 9241-4:1998/Cor 1:2000",
+        "suplemento": true
+      },
+      {
+        "id": 16876,
+        "referencia": "ISO 9241-4:1998",
+        "suplemento": false
+      }
+    ],
+    "etapa_anterior": 9020,
+    "etapa_nueva": 9060,
+    "issue": null
+  },
+  {
+    "id": "112745837ff71930",
+    "tipo": "revision_periodica",
+    "normas": [
+      "ISO 9241"
+    ],
+    "resumen": "ISO 9241-392:2015 entra en revisión periódica (90.60).",
+    "notificable": false,
+    "detectado": "2026-12-09",
+    "dato_fecha": "2026-12-09",
+    "fuente": "iso",
+    "entregable": {
+      "id": 60317,
+      "referencia": "ISO 9241-392:2015"
+    },
+    "sustituye": [],
+    "etapa_anterior": 9020,
+    "etapa_nueva": 9060,
+    "issue": null
+  },
+  {
+    "id": "0a47721fee272eaa",
+    "tipo": "revision_periodica",
+    "normas": [
+      "ISO/IEC/IEEE 8802"
+    ],
+    "resumen": "ISO/IEC/IEEE 8802-1AX:2021 entra en revisión periódica (90.60).",
+    "notificable": false,
+    "detectado": "2026-12-09",
+    "dato_fecha": "2026-12-09",
+    "fuente": "iso",
+    "entregable": {
+      "id": 81680,
+      "referencia": "ISO/IEC/IEEE 8802-1AX:2021"
+    },
+    "sustituye": [
+      {
+        "id": 69145,
+        "referencia": "ISO/IEC/IEEE 8802-1AX:2016",
+        "suplemento": false
+      },
+      {
+        "id": 73718,
+        "referencia": "ISO/IEC/IEEE 8802-1AX:2016/Cor 1:2018",
+        "suplemento": true
+      }
+    ],
+    "etapa_anterior": 9020,
+    "etapa_nueva": 9060,
+    "issue": null
+  },
+  {
+    "id": "06ba6e584c1edff2",
+    "tipo": "revision_iniciada",
+    "normas": [
+      "ISO 8000"
+    ],
+    "resumen": "El proyecto ISO/NP 8000-330 está en fase de propuesta (10.20).",
+    "notificable": false,
+    "detectado": "2026-12-09",
+    "dato_fecha": "2026-12-09",
+    "fuente": "iso",
+    "entregable": {
+      "id": 95915,
+      "referencia": "ISO/NP 8000-330"
+    },
+    "sustituye": [],
+    "etapa_anterior": null,
+    "etapa_nueva": 1020,
+    "issue": null
+  },
+  {
     "id": "ee6b4e3064573941",
     "tipo": "proyecto_avanza",
     "normas": [
