@@ -1,5 +1,45 @@
 [
   {
+    "id": "a4904d54e063c02e",
+    "tipo": "proyecto_une_info_publica",
+    "normas": [
+      "ISO 23081"
+    ],
+    "resumen": "El proyecto PNE-ISO/TR 23081-4 IN está en información pública. Plazo de alegaciones: 20 días.",
+    "notificable": false,
+    "detectado": "2026-12-13",
+    "dato_fecha": "2026-12-12",
+    "fuente": "une",
+    "entregable": {
+      "referencia": "PNE-ISO/TR 23081-4 IN",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26157"
+    },
+    "sustituye": [],
+    "etapa_anterior": null,
+    "etapa_nueva": null,
+    "issue": null
+  },
+  {
+    "id": "2a2dffc6942ab493",
+    "tipo": "proyecto_une_info_publica",
+    "normas": [
+      "ISO 30301"
+    ],
+    "resumen": "El proyecto PNE-ISO 30301 está en información pública. Plazo de alegaciones: 20 días.",
+    "notificable": false,
+    "detectado": "2026-12-13",
+    "dato_fecha": "2026-12-12",
+    "fuente": "une",
+    "entregable": {
+      "referencia": "PNE-ISO 30301",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26157"
+    },
+    "sustituye": [],
+    "etapa_anterior": null,
+    "etapa_nueva": null,
+    "issue": null
+  },
+  {
     "id": "fba20a5b21d2f125",
     "tipo": "proyecto_avanza",
     "normas": [

@@ -1,10 +1,10 @@
 {
   "version_esquema": 1,
-  "generado": "2026-12-09T19:00:26+00:00",
+  "generado": "2026-12-13T19:58:45+00:00",
   "cobertura": {
     "desde": "2000-01-01",
     "primera_tabla": "2000-01-18",
-    "ultimo_dia": "2026-12-08",
+    "ultimo_dia": "2026-12-12",
     "dias_fallidos": [
       "2000-08-05"
     ]
@@ -7713,6 +7713,30 @@
       "tipo": "info_publica",
       "mes": "2026-10",
       "filas": 11
+    },
+    "BOE-A-2026-26155": {
+      "fecha": "2026-12-12",
+      "tipo": "aprobadas",
+      "mes": "2026-11",
+      "filas": 54
+    },
+    "BOE-A-2026-26154": {
+      "fecha": "2026-12-12",
+      "tipo": "anuladas",
+      "mes": "2026-11",
+      "filas": 60
+    },
+    "BOE-A-2026-26156": {
+      "fecha": "2026-12-12",
+      "tipo": "info_publica",
+      "mes": "2026-11",
+      "filas": 136
+    },
+    "BOE-A-2026-26157": {
+      "fecha": "2026-12-12",
+      "tipo": "info_publica",
+      "mes": "2026-11",
+      "filas": 6
     }
   },
   "normas": {
@@ -11839,9 +11863,9 @@
       "titulo": "Información y documentación. Sistemas de gestión para los documentos. Requisitos.",
       "iso_adoptada": null,
       "plazo": "20",
-      "boe": "BOE-A-2019-14465",
-      "fecha": "2019-10-09",
-      "mes": "2019-09"
+      "boe": "BOE-A-2026-26157",
+      "fecha": "2026-12-12",
+      "mes": "2026-11"
     },
     "PNE-prEN ISO/IEC 15408-1": {
       "codigo": "PNE-prEN ISO/IEC 15408-1",
@@ -12535,6 +12559,17 @@
       "boe": "BOE-A-2025-17840",
       "fecha": "2025-09-08",
       "mes": "2025-08"
+    },
+    "PNE-ISO/TR 23081-4 IN": {
+      "codigo": "PNE-ISO/TR 23081-4 IN",
+      "numero": "23081",
+      "parte": "4",
+      "titulo": "Información y documentación. Metadatos para la gestión de documentos. Parte 4: Informe sobre los conjuntos de elementos de metadatos.",
+      "iso_adoptada": null,
+      "plazo": "20",
+      "boe": "BOE-A-2026-26157",
+      "fecha": "2026-12-12",
+      "mes": "2026-11"
     }
   }
 }
